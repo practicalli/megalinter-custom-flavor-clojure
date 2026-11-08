@@ -8,3 +8,4 @@
 
 - build(megalinter): 🔧 remove checkmake lint tool
 - build(megalinter): 🔧 update custom flavor using mega-linter-runner
+- ci(version-check): 🔧 set monthly version check
