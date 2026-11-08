@@ -2,7 +2,7 @@
 
 This custom MegaLinter aims to have an optimized Docker image size.
 
-It is built from official MegaLinter images, but is maintained on https://github.com/practicalli/megalinter-custom-flavor-clojure by Practicalli Engineering
+It is built from official MegaLinter images, but is maintained on [practicalli/megalinter-custom-flavor-clojure](https://github.com/practicalli/megalinter-custom-flavor-clojure) by Practicalli Engineering
 
 ## Embedded linters
 
